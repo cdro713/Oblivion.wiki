@@ -1,0 +1,2 @@
+Welcome to the Oblivion wiki!
+ # A Application Where Depressed,Suicidal People. Will Be Available 24/7.Build A Program To Rebuild People And Reshape Their Thoughts.Also Will Have Opportunities To Learn New Skills With Programs Such As Github,Google And Micrsoft.Clients will Increase Their Chances Of Success.. <Quantum Physics> Will Be A Big Key In All This!!!
